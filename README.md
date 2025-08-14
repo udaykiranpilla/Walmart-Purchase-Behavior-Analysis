@@ -1,34 +1,28 @@
 # Walmart Purchase Behavior Analysis
 
 ## 📌 Project Overview
-This project analyzes Walmart transaction data to uncover purchasing patterns across different demographic groups. It applies statistical techniques to understand how gender, marital status, and other variables influence spending behavior.  
+This project analyzes Walmart customer purchase data to identify demographic-based purchasing trends. Using statistical methods, it evaluates the impact of gender, marital status, and other factors on spending patterns.
 
 ## 🎯 Objectives
-- Identify key purchasing trends based on demographics.
-- Measure statistical significance of spending differences between groups.
-- Provide actionable recommendations for targeted marketing and inventory planning.
+- Discover key purchasing trends by customer demographics.
+- Measure statistical significance of differences in spending.
+- Recommend strategies for targeted marketing and inventory optimization.
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools & Methods
 - **Python**: Pandas, NumPy, Matplotlib, Seaborn
 - **Statistics**: Bootstrapping, Confidence Intervals
 - **Visualization**: Matplotlib, Seaborn
+- **Documentation**: Case study report in PDF
 
-## 📂 Dataset
-- Source: Walmart transaction dataset (confidential — sample dataset used here for demonstration).
-- Size: ~550,000 records.
-- Key Columns: `Gender`, `Marital_Status`, `Purchase_Amount`, `Age`, `Occupation`.
-
-## 📊 Key Analysis Steps
-1. Data Cleaning & Preprocessing.
-2. Exploratory Data Analysis (EDA) to find patterns.
-3. Bootstrapping to estimate confidence intervals.
-4. Visualization of trends across demographics.
+## 📂 Project Files
+- `report/Walmart_Case_Study.pdf` – Detailed case study with analysis and insights.
+- `visuals/` – Charts and visualizations (extracted from the PDF).
 
 ## 📈 Key Insights
-- Married customers spent on average 15% more than unmarried customers.
-- Age group 26–35 had the highest purchase frequency and total spending.
-- Certain product categories were strongly preferred by specific demographics.
+- Married customers spend on average 15% more than unmarried customers.
+- Age group 26–35 shows the highest purchase frequency.
+- Certain product categories are preferred by specific demographics.
 
 ## 📑 Recommendations
-- Target marketing campaigns towards married customers and the 26–35 age group.
-- Stock higher quantities of top-selling categories for high-spending demographics.
+- Increase marketing focus on high-spending demographics.
+- Adjust inventory levels based on identified purchase patterns.
